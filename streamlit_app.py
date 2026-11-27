@@ -156,7 +156,7 @@ with st.expander("🎵 Soundtrack Mode: *THANK YOU 4 LOVIN' ME* — Paul Partoha
             height=210,
         )
         st.link_button(
-            "🔗 Buka Langsung di YouTube (kalau player di atas error)",
+            "terima kasih sudah hadir di hidup aku yaa aripop 🐳",
             "https://youtu.be/Ul5IgSzGbWs?si=ESeUuPc5SUCTK7SB",
             use_container_width=True,
         )
@@ -180,24 +180,24 @@ if current == "Opening":
     st.markdown(
         """
     <div class="transition-card">
-        <div class="badge-spidey">Part 01 • How Did I Get This Lucky?</div>
-        <h2 style="color:#ffffff; margin-top:0;">Happy Birthday, Sayangku! 🎂🕸️</h2>
+        <div class="badge-spidey">Part 01 • How Did I Get This Lucky? 🍀</div>
+        <h2 style="color:#ffffff; margin-top:0;">Happy Twenties, Sayangku! 2️⃣0️⃣🕸️🤍</h2>
         <div class="letter-text">
             <p>
-                Happy birthday, sayangku! I really couldn't let today pass without writing something a little extra for you—karena kamu itu spesial banget buat aku, lebih dari sekadar pacar yang nge-date bareng atau saling kirim <em>reels</em> lucu tengah malam.
+                Selamat Ulang Tahun bebee! I really couldn't let today pass without writing something a little for you, karena kamu itu spesial banget buat aku, aku tidak tau kalau aku tidak bertemu kamu hari aku akan diisi dengan apa kalau ga sama kamu setiap harinya bebe ☺️
             </p>
             <p>
-                Jujur ya, kadang aku suka mikir sendiri, <em>how did I get this lucky?</em> Dari sekian banyak orang di dunia ini, semesta somehow mempertemukan aku sama kamu, dan makin ke sini aku ngerasa <em>I’m the luckiest person alive</em> bisa manggil kamu <em>mine</em>.
+                Jujur, kadang aku suka mikir sendiri, <em>how did I get this lucky?</em> ga bosen aku bilang kalau "you treat me soooOooOoo well sayangg" <em>i love you my mine💫</em>.
             </p>
         </div>
         <div class="quote-box">
-            🕷️ Spidey Sense Check: Terdeteksi 100% rasa sayang yang nggak bisa di-cancel.
+            🕷️ Spidey Sense Check: One Hundred Persent I LOVE YOU 🔋.
         </div>
     </div>
     """,
         unsafe_allow_html=True,
     )
-    if st.button("Lanjut ke Cerita 1 Tahun ➡️", use_container_width=True):
+    if st.button("Lanjut ➡️", use_container_width=True):
         go_to("1 Year Story")
         st.rerun()
 
@@ -205,14 +205,14 @@ elif current == "1 Year Story":
     st.markdown(
         """
     <div class="transition-card">
-        <div class="badge-spidey">Part 02 • One Whole Year Together</div>
-        <h2 style="color:#ffffff; margin-top:0;">Makasih Udah Mau Nemenin 1 Tahun Ini 💙❤️</h2>
+        <div class="badge-spidey">Part 02 • 5️⃣/1️⃣2️⃣🔒💗</div>
+        <h2 style="color:#ffffff; margin-top:0;">One Whole Year Together 💙❤️</h2>
         <div class="letter-text">
             <p>
-                Makasih banyak ya udah mau nemenin aku melewati satu tahun ini. <em>One whole year</em> bareng kamu rasanya cepet banget tapi juga penuh cerita yang nggak bakal aku lupain.
+                Makasih banyak ya udah mau nemenin aku melewati satu tahun ini. Bareng kamu rasanya cepet banget tapi juga penuh cerita yang nggak bakal aku lupain.
             </p>
             <p>
-                <em>Thank you for staying</em>, buat sabar ngadepin <em>mood</em> aku yang kadang naik turun kayak <em>rollercoaster</em>, buat tetep ngedengerin cerita receh aku padahal kamu mungkin lagi capek juga, dan buat selalu ada di saat aku butuh <em>support system</em>. <em>Having you by my side through this past year</em> bikin hari-hari yang berat kerasa jauh lebih ringan, dan hari-hari biasa jadi punya alasan buat senyum sendiri.
+                <em>Thank you for staying</em>, buat sabar ngadepin aku yang kadang ga jelas ini, buat tetep ngedengerin cerita aku padahal kamu mungkin lagi capek juga, dan buat selalu ada di saat aku butuh support system. <em>Having you by my side through this past year, bikin hari-hari yang berat kerasa jauh lebih ringan bebe terima kasih yaaaa.</em>
             </p>
         </div>
     </div>
@@ -225,7 +225,7 @@ elif current == "1 Year Story":
             go_to("Opening")
             st.rerun()
     with col2:
-        if st.button("Lanjut ke Mode Lucu ➡️", use_container_width=True):
+        if st.button("Lanjut ➡️", use_container_width=True):
             go_to("Tom & Jerry Mode")
             st.rerun()
 
@@ -233,7 +233,7 @@ elif current == "Tom & Jerry Mode":
     st.markdown(
         """
     <div class="transition-card">
-        <div class="badge-spidey">Part 03 • Receh & Absurd Alert</div>
+        <div class="badge-spidey">Part 03 • 🤍</div>
         <h2 style="color:#ffffff; margin-top:0;"><em>Tom & Jerry</em> Versi <em>Soft</em> 😂🕸️</h2>
         <div class="letter-text">
             <p>
