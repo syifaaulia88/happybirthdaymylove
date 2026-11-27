@@ -1,5 +1,6 @@
 import time
 import streamlit as st
+import streamlit.components.v1 as components
 
 st.set_page_config(
     page_title="Happy Birthday, My Spider-Boy! 🕸️❤️",
@@ -146,13 +147,19 @@ st.markdown(
 
 # --- PEMUTAR LAGU: PAUL PARTOHAP - THANK YOU 4 LOVIN' ME ---
 with st.expander("🎵 Soundtrack Mode: *THANK YOU 4 LOVIN' ME* — Paul Partohap", expanded=True):
-    st.write(
-        "from me to my greatest man 🎧✨"
-    )
-    tab_file, tab_yt = st.tabs(["▶️ Play the Music"])
+    st.write("from me to my greatest man 🎧✨")
+    tab_yt = st.tabs(["▶️ Play the Music"])[0]
 
     with tab_yt:
-        st.video("https://youtu.be/Ul5IgSzGbWs?si=ESeUuPc5SUCTK7SB")
+        components.iframe(
+            "https://www.youtube.com/embed/Ul5IgSzGbWs?rel=0",
+            height=210,
+        )
+        st.link_button(
+            "🔗 Buka Langsung di YouTube (kalau player di atas error)",
+            "https://youtu.be/Ul5IgSzGbWs?si=ESeUuPc5SUCTK7SB",
+            use_container_width=True,
+        )
         st.caption("Thank you for loving me ya sayang 🫂🥺🤍")
 
 # --- NAVIGASI TRANSISI ---
