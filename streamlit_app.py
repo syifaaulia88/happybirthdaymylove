@@ -144,26 +144,16 @@ st.markdown(
     unsafe_allow_html=True,
 )
 
-# --- PEMUTAR LAGU: PAUL PARTOHAP - THANK YOU FOR LOVING ME ---
-with st.expander("🎵 Soundtrack Mode: *Thank You for Loving Me* — Paul Partohap", expanded=True):
+# --- PEMUTAR LAGU: PAUL PARTOHAP - THANK YOU 4 LOVIN' ME ---
+with st.expander("🎵 Soundtrack Mode: *THANK YOU 4 LOVIN' ME* — Paul Partohap", expanded=True):
     st.write(
-        "Putar dulu lagunya biar *vibe*-nya makin dapet pas baca satu per satu bagiannya ya! 🎧✨"
+        "from me to my greatest man 🎧✨"
     )
-    tab_file, tab_yt = st.tabs(["📁 File MP3 Lokal", "▶️ Link YouTube"])
-
-    with tab_file:
-        audio_file = "thank_you_for_loving_me.mp3"
-        try:
-            with open(audio_file, "rb") as f:
-                st.audio(f.read(), format="audio/mp3")
-        except FileNotFoundError:
-            st.info(
-                "Taruh file **`thank_you_for_loving_me.mp3`** di folder yang sama dengan `app.py` supaya langsung bisa diputar di sini—atau pakai tab **Link YouTube** di sebelah!"
-            )
+    tab_file, tab_yt = st.tabs(["▶️ Play the Music"])
 
     with tab_yt:
-        st.video("https://www.youtube.com/results?search_query=Paul+Partohap+Thank+You+for+Loving+Me")
-        st.caption("Tips: ganti URL di atas dengan link langsung video/audio Paul Partohap - Thank You for Loving Me kalau mau langsung embed spesifik.")
+        st.video("https://youtu.be/Ul5IgSzGbWs?si=ESeUuPc5SUCTK7SB")
+        st.caption("Thank you for loving me ya sayang 🫂🥺🤍")
 
 # --- NAVIGASI TRANSISI ---
 selected = st.radio(
